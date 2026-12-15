@@ -1,0 +1,5 @@
+{
+  "shortName": "Warp",
+  "knobs": [{"key": "pattern", "label": "Pattern"}, {"key": "mix", "label": "Mix"}, {"key": "swing", "label": "Swing"}],
+  "shiftKnobs": [{"key": "length", "label": "Length"}, {"key": "warp", "label": "Warp"}, {"key": "output", "label": "Output"}]
+}

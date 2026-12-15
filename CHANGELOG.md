@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.0 (2026-12)
+- Bigger buttons, easier to tap: every button, preset and switch on the screen is now at least 48 pixels each way (the size Akai recommends), and a switch now flips wherever you touch its box, its name included.
+- Control names under knobs and switches are bigger (22 px) and easier to read from arm's length.
+- Built and checked with Akai's MPC Plugin SDK 1.2.
+- The sound, the Q-Links and saved projects are unchanged.
+- MPC Sample: works as a Knob FX (firmware 1.4.0 or later, Custom Plug-In Support on). Knobs: Pattern, Mix, Swing. With SHIFT: Length, Warp, Output.
+- EDIT page: the DICE amount (MILD, MEDIUM, WILD) is now one row of big buttons next to ROLL.
+
 ## 1.5.0 (2026-11)
 - New **Hi-Fi** look (the fifth on the LOOK selector, from PotentialBox): walnut cheeks, a brushed charcoal faceplate, raised panels, domed knobs lit in the plugin's colour, moulded cream keys and green glass displays.
 - The LOOK selector now has five looks: Print Plate, Night Rack, Colour Block, Vintage and Hi-Fi.
